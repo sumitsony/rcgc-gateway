@@ -2,6 +2,7 @@
 
 \*\*Routing, Caching, Guardrails, and Cost tracking.\*\*
 
+<img width="1400" height="725" alt="image" src="https://github.com/user-attachments/assets/b12fc9f1-8130-412e-a94e-d44536260cf3" />
 
 
 A hands-on, production-grade control plane for LLM applications. Built from scratch to demonstrate the core pillars of LLMOps without relying on heavy frameworks.
