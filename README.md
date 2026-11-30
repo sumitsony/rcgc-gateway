@@ -52,9 +52,11 @@ A hands-on, production-grade control plane for LLM applications. Built from scra
 
 \## Testing
 
-\- Run fast automated tests: `pytest tests/`
-
-\- Run live integration smoke test: `python smoke\_test.py` (requires valid API keys and local Ollama running).
+### Testing
+- Run all tests: `pytest tests/`
+- Run **functional tests** (gateway logic): `pytest tests/functional/`
+- Run **red team tests** (security & PII defense): `pytest tests/red_team/`
+- Run live integration smoke test: `python smoke_test.py`
 
 
 
